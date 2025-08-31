@@ -1,0 +1,52 @@
+:root {
+    --peach-soft: #ff8f52;
+    --olive-green: #346b3b;
+}
+
+#hero-section {
+  height: 28rem;
+  background-image: url("https://images.unsplash.com/photo-1561828995-aa79a2db86dd?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 99vw;
+  margin: 0;
+  padding: 0;
+}
+
+#hero-section h1 {
+    font-size: 3.5rem;
+}
+
+#alt-color {
+    color: var(--peach-soft) ;
+}
+
+#style {
+    color: white;
+}
+
+#hero-section p {
+    color: white;
+    font-size: 1.5rem;
+}
+
+#hero-section button {
+    width: 10rem;
+    height: 3rem;
+    margin: 1rem;
+    border-radius: .5rem;
+    border: none;
+    background-color: white;
+    color: var(--olive-green)
+}
+
+#hero-section button a {
+    text-decoration: none;
+    color: var(--olive-green);
+    font-size: .9rem;
+}
+

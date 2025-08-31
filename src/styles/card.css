@@ -1,0 +1,33 @@
+.product-card {
+  width: 18rem;
+  height: 30rem;
+  border-radius: 1rem;
+  background-color: white;
+  outline: 1px solid grey;
+
+}
+
+.product-card img {
+  width: 18rem;
+  height: 20rem;
+  border-radius: .5rem;
+}
+
+.purchase {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0.5rem;
+}
+
+.product-details {
+  margin: 0.5rem;
+}
+.product-card button {
+  width: 2rem;
+  height: 2rem;
+}
+.product-card img#icon {
+  width: 1rem;
+  height: 1rem;
+}

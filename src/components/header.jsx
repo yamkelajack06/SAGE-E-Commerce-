@@ -3,6 +3,9 @@ import cartIcon from "../assets/cart-icon.png";
 import "../styles/header.css";
 
 const Header = () => {
+  const handleSubmit = (e) => {
+    e.preventDefault();
+  };
   return (
     <header>
       <h1 id="store-name">SAGE</h1>
@@ -22,7 +25,7 @@ const Header = () => {
       <form role="search">
         <input id="search-input" type="text" placeholder="Search products..." />
       </form>
-      <button aria-label="View cart">
+      <button id = "cart" aria-label="View cart" onClick={handleSubmit}>
         <Link to="/cart">
           <img src={cartIcon} alt="" className="cart-icon" />
         </Link>

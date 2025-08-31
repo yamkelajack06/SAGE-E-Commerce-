@@ -3,6 +3,7 @@ import jewelIcon from "../assets/jewelery-icon.png";
 import electronicsIcon from "../assets/electronics-icon.png";
 import "../styles/main.css";
 import ProductCard from "./productCard";
+import { Link } from "react-router-dom";
 
 const MainSection = () => {
   const mensDesc = "Modern essentials for contemporary men";
@@ -16,7 +17,7 @@ const MainSection = () => {
     "Electronics",
   ];
   return (
-    <main>
+    <main className="main-section">
       <section className="shopping-categories">
         <div className="heading-container">
           <h1>Shop by Category</h1>
@@ -49,9 +50,12 @@ const MainSection = () => {
       </section>
 
       <section className="products">
-        <div className="heading-container">
-          <h1>Featured Products</h1>
-          <p>Discover the most popular items</p>
+        <div className="heading-container" id = "header-2">
+          <div className="heading">
+            <h1>Featured Products</h1>
+            <p>Discover the most popular items</p>
+          </div>
+          <button><Link>View all procucts</Link></button>
         </div>
         <div className="product-cards-container">
           <ProductCard />
@@ -71,7 +75,9 @@ const MainSection = () => {
 const CategoryCard = ({ category, description, icon }) => {
   return (
     <div className="category-card">
-      <img src={icon} atl="category icon" />
+      <div className="icon-container">
+        <img src={icon} atl="category icon" />
+      </div>
       <h3>{category}</h3>
       <p>{description}</p>
     </div>

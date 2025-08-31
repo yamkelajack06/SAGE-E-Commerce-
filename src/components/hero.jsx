@@ -4,8 +4,8 @@ import "../styles/hero.css";
 const HeroSection = () => {
   return (
     <section aria-label="hero section" id="hero-section">
-      <h1>Modern Style,</h1>
-      <h1>TImeless Living</h1>
+      <h1 id = "style">Timeless Style,</h1>
+      <h1 id = "alt-color">Modern Living</h1>
       <p>
         {" "}
         Discover timeless pieces that blend contemporary style with sustainable
