@@ -1,8 +1,7 @@
 import Header from "../components/header";
 import HeroSection from "../components/hero";
-import MainSection from "../components/main";
+import MainSection from "../components/mainSection";
 import Footer from "../components/footer";
-import ProductCard from "../components/productCard";
 
 const HomePage = () => {
   return (

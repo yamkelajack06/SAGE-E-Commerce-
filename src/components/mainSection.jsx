@@ -1,5 +1,5 @@
 import clothingIcon from "../assets/clothing-icon.png";
-import jewelIcon from "../assets/jewelry-icon.png";
+import jewelIcon from "../assets/jewelery-icon.png";
 import electronicsIcon from "../assets/electronics-icon.png";
 import "../styles/main.css";
 import ProductCard from "./productCard";
