@@ -8,9 +8,12 @@ const Header = () => {
   };
   return (
     <header>
-      <h1 id="store-name">SAGE</h1>
+      <div className="space mobile-only"></div>
+      <h1 id="store-name" className="desktop-only">
+        SAGE
+      </h1>
       <nav>
-        <ul className="navigations">
+        <ul className="navigations desktop-only">
           <li>
             <Link to="/">Home</Link>
           </li>
@@ -25,7 +28,7 @@ const Header = () => {
       <form role="search">
         <input id="search-input" type="text" placeholder="Search products..." />
       </form>
-      <button id = "cart" aria-label="View cart" onClick={handleSubmit}>
+      <button id="cart" aria-label="View cart" onClick={handleSubmit} className="desktop-only">
         <Link to="/cart">
           <img src={cartIcon} alt="" className="cart-icon" />
         </Link>

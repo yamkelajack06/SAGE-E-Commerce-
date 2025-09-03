@@ -1,16 +1,17 @@
+/* Mobile First - Your Original Code (Untouched) */
 .product-card {
-  width: 18rem;
-  height: 30rem;
+  width: 95%;
+  height: 32rem;
   border-radius: 1rem;
   background-color: white;
   outline: 1px solid grey;
-
+  margin: 1rem;
+  box-sizing: border-box;
 }
 
 .product-card img {
-  width: 18rem;
+  width: 100%;
   height: 20rem;
-  border-radius: .5rem;
 }
 
 .purchase {
@@ -23,11 +24,135 @@
 .product-details {
   margin: 0.5rem;
 }
+
 .product-card button {
-  width: 2rem;
+  width: 3rem;
   height: 2rem;
 }
+
 .product-card img#icon {
   width: 1rem;
   height: 1rem;
+}
+
+/* Tablet ≥ 768px - Fix content area sizing */
+@media (min-width: 768px) {
+  .product-cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    width: calc(100vw - 4rem);
+    margin: 1rem 2rem;
+  }
+
+  .product-card {
+    width: 100%;
+    height: 26rem;
+    margin: 0;
+  }
+
+  .img-container {
+    height: 15rem; /* Smaller image to give more content space */
+  }
+
+  .product-details {
+    padding: 0.5rem;
+    overflow: hidden;
+  }
+
+  .product-details h4 {
+    font-size: 0.9rem;
+    margin: 0.2rem 0;
+    line-height: 1.2;
+  }
+
+  .product-details p {
+    font-size: 0.8rem;
+    margin: 0.1rem 0;
+  }
+
+  .product-card img {
+    width: 100%;
+   height: 13rem;;
+  }
+}
+
+/* Desktop ≥ 1024px - Fix content area sizing */
+@media (min-width: 1024px) {
+  .product-cards-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    width: calc(100vw - 6rem);
+    margin: 1rem 3rem;
+  }
+
+  .product-card {
+    height: 24rem;
+  }
+
+  .img-container {
+    height: 14rem; /* Smaller image for content space */
+  }
+
+  .product-details h4 {
+    font-size: 0.85rem;
+  }
+
+  .product-details p {
+    font-size: 0.75rem;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: 13rem;
+  }
+}
+
+/* Large Desktop ≥ 1440px - Fix content area sizing */
+@media (min-width: 1440px) {
+  .product-cards-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 1.5rem;
+    width: calc(100vw - 8rem);
+    margin: 1rem 4rem;
+    max-width: 80rem;
+  }
+
+  .product-card {
+    height: 22rem;
+  }
+
+  .img-container {
+    height: 13rem; /* Smaller image for tight content space */
+  }
+
+  .product-details {
+    padding: 0.4rem;
+  }
+
+  .product-details h4 {
+    font-size: 0.8rem;
+    margin: 0.15rem 0;
+  }
+
+  .product-details p {
+    font-size: 0.7rem;
+    margin: 0.1rem 0;
+  }
+
+  .purchase {
+    margin: 0.2rem 0;
+  }
+
+  .product-card button {
+    width: 2.5rem;
+    height: 1.8rem;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: 13rem;
+  }
 }

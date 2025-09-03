@@ -18,8 +18,8 @@ const Footer = () => {
             practices. Our curated collection celebrates quality, comfort, and conscious living.
           </p>
           <form>
-            <input type="email" placeholder="Your email" />
-            <button type="submit" id="email-submit">Submit</button>
+            <input type="email" placeholder="Your email" id = "email" />
+            <button type="submit" id="email-submit">Subscribe</button>
           </form>
         </div>
 

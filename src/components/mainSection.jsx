@@ -6,6 +6,8 @@ import ProductCard from "./productCard";
 import { Link } from "react-router-dom";
 
 const MainSection = () => {
+  //Refactor this code combine -use objects instead and group desciption and category together
+  //This is just for quick prototyping
   const mensDesc = "Modern essentials for contemporary men";
   const womenDesc = "Elegant pieces for every occassion";
   const jewlDesc = "Timeless accessories to complete your look";
@@ -55,7 +57,7 @@ const MainSection = () => {
             <h1>Featured Products</h1>
             <p>Discover the most popular items</p>
           </div>
-          <button><Link>View all procucts</Link></button>
+          <button id = "view-all"><Link to = "/products">View all procucts</Link></button>
         </div>
         <div className="product-cards-container">
           <ProductCard />
