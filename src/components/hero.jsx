@@ -16,7 +16,7 @@ const HeroSection = () => {
           <Link to="/products">Shop Collection</Link>
         </button>
         <button aria-label="learn more">
-          <Link>Learn More</Link>
+          <Link to = "/cart">Go to Cart</Link>
         </button>
       </nav>
     </section>

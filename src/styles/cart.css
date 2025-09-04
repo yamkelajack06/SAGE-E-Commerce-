@@ -1,0 +1,67 @@
+:root {
+  --olive-green: #346b3b;
+  --main-background-color: #fcf7f7;
+}
+
+.cart {
+    min-height: 100vh;
+}
+
+.return button {
+  border: none;
+  height: 2rem;
+  width: 5rem;
+  background-color: var(--main-background-color);
+  display: flex;
+  align-items: center;
+  margin: 1rem;
+}
+
+.return img {
+  width: 2.5rem;
+  height: 2rem;
+}
+
+.cart.empty {
+  display: flex;
+  flex-direction: column;
+  min-height: 30em;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.cart-bag {
+  width: 10rem;
+  height: 10rem;
+  margin: 1rem;
+}
+
+.cart.empty h1 {
+  margin: 0.5rem;
+}
+
+.cart.empty p {
+  margin: 0 0.5rem 0.5rem 0.5rem;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.cart.empty button {
+  margin: 0.5rem;
+  background-color: var(--olive-green);
+}
+
+.cart.empty button a {
+  color: white;
+}
+
+.cart.not-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.num-items {
+   margin: .5rem 1rem; 
+}
