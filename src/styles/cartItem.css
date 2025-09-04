@@ -1,19 +1,19 @@
 :root {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 .cart-item {
   width: calc(100vw-8rem);
-  min-height: 20rem;
+  height: minmax(30rem, 35rem);
   margin: 1rem;
   border-radius: 0.5rem;
   background-color: white;
-   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 .cart-item img {
   height: 12rem;
-  width: 90%;
+  width: calc(100% - 2rem);
   margin: 1rem;
   border-radius: 0.5rem;
   max-width: 100%;
@@ -68,26 +68,98 @@
   border-radius: 0 0.5rem 0.5rem 0;
 }
 .item-control {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
 
 .item-control button {
-    width: 3rem;
-    height: 2.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 1rem;
+  width: 3rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem;
 }
 
 .item-control img {
-    height: 2rem;
-    width: 90%;
+  height: 2rem;
+  width: 90%;
 }
 
 .item-control p {
+  margin: 1rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Tablet ≥ 768px (similar to mobile but with some adjustments) */
+@media (min-width: 768px) {
+}
+
+/* Desktop ≥ 1024px (transitioning toward large desktop layout) */
+@media (min-width: 1024px) {
+}
+
+/* Large Desktop ≥ 1440px */
+@media (min-width: 1440px) {
+  .cart-item {
+    width: calc(100vw - 45rem);
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    height: 10rem;
+  }
+
+  .cart-item img {
+    height: 8rem;
+    width: calc(100vw - 85rem);
+    margin: 0;
+  }
+
+  .item-details-container {
     margin: 1rem;
-    font-size: 1.3rem;
-    font-weight: bold;
+    display: flex;
+    max-width: 60%;
+  }
+
+  .item-details h3,
+  .item-details p {
+    font-size: 1rem;
+  }
+
+  .btn-container {
+    justify-content: start;
+  }
+
+  .btn-container button {
+    width: calc(100% - 18rem);
+    height: 2rem;
+  }
+
+  .btn-container p {
+    width: calc(100% - 18rem);
+    height: 1.9rem;
+  }
+
+  .item-control {
+    height: 6rem;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item-control button {
+    height: 2rem;
+    margin: 0;
+  }
+  .item-control img {
+    height: 1.5rem;
+    width: 1.5rem;
+  }
+
+  .item-control p {
+    font-size: 1rem;
+    margin: 0;
+  }
 }

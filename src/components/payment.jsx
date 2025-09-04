@@ -29,10 +29,12 @@ const OrderSummary = ({
         <p>{TAXRate}</p>
       </div>
       <div className="total">
-        <h2>Total</h2>
+        <h2 aria-label="price total label">Total</h2>
         <p>{subTotal}</p>
       </div>
-      <div className="shipping-message">Add {TAXRate} to get free shipping</div>
+      <div className="shipping-message no-display">
+        Add {TAXRate} to get free shipping
+      </div>
       <button className="checkout-button">Proceed to checkout</button>
       <button className="return-shopping">
         <Link to="/products"> Continue shopping</Link>
