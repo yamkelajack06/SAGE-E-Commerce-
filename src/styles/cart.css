@@ -76,15 +76,73 @@
 
 /* Large Desktop ≥ 1440px */
 @media (min-width: 1440px) {
-    .cart {
-        margin: 2rem;
-    }
-    .return img {
-       height: 1.5rem;
-       margin: 0 1rem;
-    }
+  .cart {
+    margin: 2rem;
+  }
+  .return img {
+    height: 1.5rem;
+    margin: 0 1rem;
+  }
 
-    .num-items {
-        margin: 0 2rem;
-    }
+  .num-items {
+    margin: 0 2rem;
+  }
+}
+
+/* Tablet ≥ 768px */
+@media (min-width: 768px) {
+  .cart.not-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 2rem;
+  }
+
+  .return {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .return button {
+    margin: 1.5rem;
+  }
+
+  .num-items {
+    margin: 1rem 2rem;
+    font-size: 1.3rem;
+  }
+
+  .cart.empty {
+    margin: 2rem;
+  }
+
+  .cart.empty h1 {
+    font-size: 2rem;
+  }
+
+  .cart.empty p {
+    font-size: 1.3rem;
+    max-width: 30rem;
+  }
+}
+
+/* Desktop ≥ 1024px */
+@media (min-width: 1024px) {
+  .cart.not-empty {
+    margin: 0 3rem;
+  }
+
+  .return button {
+    margin: 2rem;
+  }
+
+  .num-items {
+    margin: 1rem 3rem;
+    font-size: 1.4rem;
+  }
+
+  .cart.empty {
+    margin: 3rem;
+  }
 }

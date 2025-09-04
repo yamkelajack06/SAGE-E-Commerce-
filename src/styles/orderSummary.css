@@ -79,3 +79,67 @@
     margin: 0.5rem 1rem;
   }
 }
+
+/* Tablet ≥ 768px */
+@media (min-width: 768px) {
+  .cart-summary {
+    width: calc(100vw - 6rem);
+    margin: 1.5rem 2rem;
+  }
+
+  .cart-summary h1 {
+    font-size: 1.5rem;
+    margin: 1.5rem;
+  }
+
+  .sub-total,
+  .shipping,
+  .tax,
+  .total {
+    margin: 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  .checkout-button {
+    width: calc(100vw - 8rem);
+    height: 3.2rem;
+    font-size: 1.1rem;
+    margin: 1rem;
+  }
+
+  .return-shopping {
+    width: calc(100vw - 8rem);
+    margin: 0.5rem 1rem;
+  }
+}
+
+/* Desktop ≥ 1024px */
+@media (min-width: 1024px) {
+  .cart.not-empty {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+    margin: 2rem 3rem;
+  }
+
+  .cart-items-container {
+    flex: 1;
+  }
+
+  .cart-summary {
+    width: 25rem;
+    min-width: 25rem;
+    margin: 0;
+  }
+
+  .checkout-button {
+    width: calc(100% - 2rem);
+    margin: 1rem;
+  }
+
+  .return-shopping {
+    width: calc(100% - 2rem);
+    margin: 0.5rem 1rem;
+  }
+}

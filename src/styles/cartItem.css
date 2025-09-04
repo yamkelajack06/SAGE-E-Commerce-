@@ -92,15 +92,15 @@
   font-weight: bold;
 }
 
-/* Tablet ≥ 768px (similar to mobile but with some adjustments) */
+/* Tablet â‰¥ 768px (similar to mobile but with some adjustments) */
 @media (min-width: 768px) {
 }
 
-/* Desktop ≥ 1024px (transitioning toward large desktop layout) */
+/* Desktop â‰¥ 1024px (transitioning toward large desktop layout) */
 @media (min-width: 1024px) {
 }
 
-/* Large Desktop ≥ 1440px */
+/* Large Desktop â‰¥ 1440px */
 @media (min-width: 1440px) {
   .cart-item {
     width: calc(100vw - 45rem);
@@ -163,3 +163,4 @@
     margin: 0;
   }
 }
+
