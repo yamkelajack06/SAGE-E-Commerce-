@@ -2,11 +2,16 @@ import { Link, Outlet } from "react-router-dom";
 import cartIcon from "../assets/cart-icon.png";
 import "../styles/header.css";
 import Footer from "./footer";
+import { useState } from "react";
+import { useAppContext } from "../context/AppContext.jsx";
 
 const Header = () => {
+  const { globalState } = useAppContext();
+
   const handleSubmit = (e) => {
     e.preventDefault();
   };
+
   return (
     <>
       <header>
@@ -42,11 +47,12 @@ const Header = () => {
         >
           <Link to="/cart">
             <img src={cartIcon} alt="" className="cart-icon" />
+            <div className="num-items"><p>{globalState.cartCount}</p></div>
           </Link>
         </button>
       </header>
-      <Outlet/>
-      <Footer/>
+      <Outlet />
+      <Footer />
     </>
   );
 };

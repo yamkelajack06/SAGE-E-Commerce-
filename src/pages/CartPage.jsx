@@ -1,15 +1,18 @@
-import { useState } from "react";
 import ShoppingBagIcon from "../assets/shopping-bag.png";
 import ReturnIcon from "../assets/back.png";
 import { Link } from "react-router-dom";
 import "../styles/cart.css";
 import CartItem from "../components/cartItemCard";
 import OrderSummary from "../components/payment";
+import { useAppContext } from "../context/AppContext";
 
 const Cart = () => {
-  const [numItems, setNumItems] = useState(1);
+  const { globalState } = useAppContext();
+  const numItems = globalState.cartCount;
+  const cartItems = globalState.cartItems;
+
   let item;
-  numItems === 1 ? item = "item": item = "items";
+  numItems === 1 ? (item = "item") : (item = "items");
 
   if (numItems == 0) {
     return (
@@ -40,15 +43,25 @@ const Cart = () => {
               <img src={ReturnIcon} alt="return button arrow" />{" "}
             </Link>
           </button>
-          <h1 className="num-items">Shopping cart {"("}{numItems} {item}{")"}</h1>
+          <h1 className="num-items">
+            Shopping cart {"("}
+            {numItems} {item}
+            {")"}
+          </h1>
         </div>
 
         <div className="cart not-empty">
           <div className="cart-items-container">
-            <CartItem />
-            <CartItem />
-            <CartItem />
-            <CartItem />
+            {cartItems.map((cartItem) => (
+              <CartItem
+                key={cartItem.id}
+                product={cartItem}
+                description={cartItem.title}
+                category={cartItem.category}
+                price={cartItem.price}
+                img={cartItem.image}
+              />
+            ))}
           </div>
           <OrderSummary />
         </div>

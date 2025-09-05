@@ -24,12 +24,12 @@ const router = createBrowserRouter([
         path: "categories",
         element: <Categories />,
       },
-    ],
-  },
-  {
+      {
         path: "cart",
         element: <Cart />,
-      },
+      }
+    ],
+  },
 ]);
 
 export default router;

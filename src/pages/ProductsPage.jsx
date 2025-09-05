@@ -8,7 +8,8 @@ import ProductCard from "../components/productCard";
 import MobileFilter from "../components/mobileFilter";
 
 const Products = () => {
-  const [numProducts, setNumProducts] = useState(20);
+  const [products, setProducts] = useState([]);
+  const [numProducts, setNumProducts] = useState(0);
   const [showDropDown, setShowDropdown] = useState(false);
   const [isMobileFilterOpen, setIsMobileFilterOpen] = useState(false);
 
@@ -68,6 +69,19 @@ const Products = () => {
     };
   }, [isMobileFilterOpen]);
 
+  //Fetch the data and use it when the component mounts
+  useEffect(() => {
+    let newProducts = [];
+    fetch("https://fakestoreapi.com/products")
+      .then((response) => response.json())
+      .then((data) => {
+        console.log(data);
+        newProducts = data;
+        setProducts(newProducts);
+        setNumProducts(newProducts.length);
+      });
+  }, []);
+
   return (
     <section id="products" className="products">
       <h1 className="product-label">Products</h1>
@@ -118,26 +132,9 @@ const Products = () => {
           </div>
 
           <div id="products-container" className="products-cotainer list">
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
-            <ProductCard />
+            {products.map((product) => {
+              return <ProductCard product={product} key={product.id} />;
+            })}
           </div>
         </div>
       </div>

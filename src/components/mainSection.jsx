@@ -52,22 +52,24 @@ const MainSection = () => {
       </section>
 
       <section className="products">
-        <div className="heading-container" id = "header-2">
+        <div className="heading-container" id="header-2">
           <div className="heading">
             <h1>Featured Products</h1>
             <p>Discover the most popular items</p>
           </div>
-          <button id = "view-all"><Link to = "/products">View all procucts</Link></button>
+          <button id="view-all">
+            <Link to="/products">View all procucts</Link>
+          </button>
         </div>
         <div className="product-cards-container">
+          {/* <ProductCard />
           <ProductCard />
           <ProductCard />
           <ProductCard />
           <ProductCard />
           <ProductCard />
           <ProductCard />
-          <ProductCard />
-          <ProductCard />
+          <ProductCard /> */}
         </div>
       </section>
     </main>

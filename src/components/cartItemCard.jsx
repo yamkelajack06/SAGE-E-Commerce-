@@ -1,8 +1,8 @@
 import formatRand from "../utils/formater";
 import deleteIcon from "../assets/bin.png";
 import "../styles/cartItem.css";
-import { useState } from "react";
-//Default values for testing
+import { useAppContext } from "../context/AppContext.jsx";
+
 const DEFAULT_IMAGE =
   "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dCUyMHNoaXJ0fGVufDB8fDB8fHww";
 const DEFAULT_DESCRIPTION =
@@ -11,19 +11,32 @@ const DEFAULT_CATEGORY = "Men's clothing";
 const DEFAULT_PRICE = formatRand(520.3);
 
 const CartItem = ({
+  product,
   description = DEFAULT_DESCRIPTION,
   category = DEFAULT_CATEGORY,
   price = DEFAULT_PRICE,
   img = DEFAULT_IMAGE,
 }) => {
-  const [quantity, setQuantity] = useState(1);
+  const { updateCartItemQuantity, removeFromCart, globalState } =
+    useAppContext();
+
+  const cartItem = globalState.cartItems.find(
+    (item) => item.id === product?.id
+  );
+  const quantity = cartItem ? cartItem.quantity : 1;
+
   const handleAdd = () => {
-    setQuantity(quantity + 1);
+    updateCartItemQuantity(product.id, quantity + 1);
   };
 
   const handleRemove = () => {
-    setQuantity(quantity - 1);
+    updateCartItemQuantity(product.id, quantity - 1);
   };
+
+  const handleDelete = () => {
+    removeFromCart(product.id);
+  };
+
   return (
     <div className="cart-item">
       <div className="item-details-container">
@@ -51,7 +64,7 @@ const CartItem = ({
         </div>
       </div>
       <div className="item-control">
-        <button>
+        <button onClick={handleDelete}>
           <img src={deleteIcon} alt="dustbin icon" />
         </button>
         <p>{price}</p>
