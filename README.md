@@ -1,12 +1,50 @@
-# React + Vite
+# React Shopping Cart — Learning Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project was created as part of **The Odin Project** curriculum.  
+It serves as a learning exercise to practice and apply the **React fundamentals** I have learnt so far.  
 
-Currently, two official plugins are available:
+The focus areas of this project include:
+- Component-based architecture  
+- React Router for navigation  
+- State management using React hooks  
+- The useEffect hook for side effects and data fetching  
+- Props handling and validation  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The application uses the **FakeStore API** to simulate an online shopping experience.  
+Users can browse products, add them to a cart, and adjust quantities, all within a single-page React application.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Learning Goals
+This project was built to:
+- Strengthen understanding of React fundamentals  
+- Practice building a multi-page app using React Router  
+- Manage state and update the user interface dynamically  
+- Work with external APIs using useEffect  
+- Write clean, reusable, and modular components  
+- Perform basic testing with React Testing Library  
+
+---
+
+## Features
+- Three main pages:
+  - **Home Page** – A simple landing page introducing the app.  
+  - **Shop Page** – Displays products fetched from the FakeStore API.  
+  - **Cart Page** – Shows items added to the cart, with the ability to update quantities or remove them.
+  -**Checkout Page** a simple checkout page simulating the checkout process in a real store
+
+- A navigation bar that remains visible across all pages.  
+- Real-time cart item count displayed in the navigation bar.  
+- Product quantity controls (increment, decrement, and manual input).  
+- Data fetched dynamically from the FakeStore API.  
+- Clean and responsive design.  
+
+---
+
+## Tech Stack
+- Javascript and React  
+- React Router DOM  
+- FakeStore API  
+- Local storage API for data persistance
+- Vanilla CSS for styling  

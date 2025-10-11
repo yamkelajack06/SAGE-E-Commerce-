@@ -1,12 +1,26 @@
-import React, { createContext, useContext, useState } from "react";
+import React, { createContext, useContext, useState, useEffect } from "react";
 
 const AppContext = createContext();
 
 export const AppProvider = ({ children }) => {
-  const [globalState, setGlobalState] = useState({
-    cartItems: [],
-    cartCount: 0,
+  const [globalState, setGlobalState] = useState(() => {
+    const savedCart = localStorage.getItem("cartItems");
+    if (savedCart) {
+      const cartItems = JSON.parse(savedCart);
+      return {
+        cartItems,
+        cartCount: cartItems.reduce((total, item) => total + item.quantity, 0),
+      };
+    }
+    return {
+      cartItems: [],
+      cartCount: 0,
+    };
   });
+
+  useEffect(() => {
+    localStorage.setItem("cartItems", JSON.stringify(globalState.cartItems));
+  }, [globalState.cartItems]);
 
   const addToCart = (product) => {
     setGlobalState((prev) => {
