@@ -1,166 +1,257 @@
-:root {
-  box-sizing: border-box;
+/* Desktop First - Cart Item Card */
+.cart-item {
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
 }
 
-.cart-item {
-  width: calc(100vw-8rem);
-  height: minmax(30rem, 35rem);
-  margin: 1rem;
-  border-radius: 0.5rem;
-  background-color: white;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+.cart-item:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.item-details-container {
+  display: flex;
+  gap: 1.5rem;
+  flex: 1;
+  min-width: 0;
 }
 
 .cart-item img {
-  height: 12rem;
-  width: calc(100% - 2rem);
-  margin: 1rem;
+  width: 8rem;
+  height: 8rem;
+  object-fit: contain;
   border-radius: 0.5rem;
-  max-width: 100%;
+  background-color: #fafafa;
+  padding: 0.5rem;
+  flex-shrink: 0;
 }
 
-.cart-item button {
-  width: 10rem;
-  height: 5;
+.item-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
 }
 
 .item-details h3 {
-  margin: 0.5rem;
-  max-width: 100%;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
 }
 
-.item-details p {
-  font-size: 1.2rem;
-  margin: 0.5rem;
+.item-details > p {
+  font-size: 0.95rem;
+  color: var(--grey-text);
+  margin: 0;
 }
 
 .btn-container {
   display: flex;
-  margin: 0.5rem;
   align-items: center;
-  justify-content: center;
+  gap: 0;
+  height: 2.5rem;
 }
 
 .btn-container button {
-  width: 5rem;
+  width: 2.5rem;
   height: 2.5rem;
   background-color: white;
+  border: 1px solid #d1d1d1;
+  font-size: 1.25rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
 }
 
-.btn-container p {
-  width: 5rem;
-  text-align: center;
-  transform: translateY(-8px);
-  outline: 1px solid grey;
-  background-color: white;
-  height: 2.4rem;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  place-items: center;
+.btn-container button:hover {
+  background-color: var(--olive-green);
+  color: white;
+  border-color: var(--olive-green);
 }
 
 #remove-button {
   border-radius: 0.5rem 0 0 0.5rem;
+  border-right: none;
 }
 
 #add-button {
   border-radius: 0 0.5rem 0.5rem 0;
-}
-.item-control {
-  display: flex;
-  justify-content: space-between;
+  border-left: none;
 }
 
-.item-control button {
-  width: 3rem;
+.btn-container p {
+  width: 4rem;
   height: 2.5rem;
+  margin: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 1rem;
+  background-color: #fafafa;
+  border-top: 1px solid #d1d1d1;
+  border-bottom: 1px solid #d1d1d1;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.item-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.item-control button {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: transparent;
+  border: 1px solid #d1d1d1;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.item-control button:hover {
+  background-color: #fff0f0;
+  border-color: var(--peach-red);
 }
 
 .item-control img {
-  height: 2rem;
-  width: 90%;
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .item-control p {
-  margin: 1rem;
-  font-size: 1.3rem;
-  font-weight: bold;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--olive-green);
+  margin: 0;
 }
 
-/* Tablet â‰¥ 768px (similar to mobile but with some adjustments) */
-@media (min-width: 768px) {
-}
-
-/* Desktop â‰¥ 1024px (transitioning toward large desktop layout) */
-@media (min-width: 1024px) {
-}
-
-/* Large Desktop â‰¥ 1440px */
-@media (min-width: 1440px) {
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
   .cart-item {
-    width: calc(100vw - 45rem);
-    margin-top: 0;
-    display: flex;
-    justify-content: space-between;
-    height: 10rem;
-  }
-
-  .cart-item img {
-    height: 8rem;
-    width: calc(100vw - 85rem);
-    margin: 0;
+    padding: 1.25rem;
   }
 
   .item-details-container {
-    margin: 1rem;
-    display: flex;
-    max-width: 60%;
+    gap: 1.25rem;
   }
 
-  .item-details h3,
-  .item-details p {
+  .cart-item img {
+    width: 7rem;
+    height: 7rem;
+  }
+
+  .item-details h3 {
     font-size: 1rem;
+  }
+
+  .item-details > p {
+    font-size: 0.875rem;
   }
 
   .btn-container {
-    justify-content: start;
+    height: 2.25rem;
   }
 
   .btn-container button {
-    width: calc(100% - 18rem);
-    height: 2rem;
+    width: 2.25rem;
+    height: 2.25rem;
+    font-size: 1.125rem;
   }
 
   .btn-container p {
-    width: calc(100% - 18rem);
-    height: 1.9rem;
-  }
-
-  .item-control {
-    height: 6rem;
-    margin: 1rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .item-control button {
-    height: 2rem;
-    margin: 0;
-  }
-  .item-control img {
-    height: 1.5rem;
-    width: 1.5rem;
+    width: 3.5rem;
+    height: 2.25rem;
+    font-size: 0.95rem;
   }
 
   .item-control p {
-    font-size: 1rem;
-    margin: 0;
+    font-size: 1.125rem;
   }
 }
 
+/* Mobile (<768px) */
+@media (max-width: 767px) {
+  .cart-item {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .item-details-container {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .cart-item img {
+    width: 100%;
+    height: 12rem;
+    margin: 0;
+  }
+
+  .item-details {
+    gap: 0.5rem;
+  }
+
+  .item-details h3 {
+    font-size: 1rem;
+  }
+
+  .item-details > p {
+    font-size: 0.875rem;
+  }
+
+  .btn-container {
+    justify-content: center;
+    height: 2.5rem;
+  }
+
+  .btn-container button {
+    width: 3rem;
+    height: 2.5rem;
+  }
+
+  .btn-container p {
+    width: 4rem;
+    height: 2.5rem;
+  }
+
+  .item-control {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0;
+  }
+
+  .item-control button {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .item-control p {
+    font-size: 1.25rem;
+  }
+}
