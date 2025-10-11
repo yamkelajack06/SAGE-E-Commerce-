@@ -6,7 +6,6 @@ import Header from "../components/header";
 import Categories from "../pages/CategoryPage";
 import Cart from "../pages/CartPage";
 import Checkout from "../pages/CheckoutPage";
-import OrderConfirmationPage from "../pages/OrderConfirmationPage";
 
 const router = createBrowserRouter([
   {
@@ -34,10 +33,6 @@ const router = createBrowserRouter([
         path: "checkout",
         element: <Checkout />,
       },
-      {
-        path: "order-confirmation",
-        element: <OrderConfirmationPage />,
-      }
     ],
   },
 ]);
