@@ -47,4 +47,5 @@ This project was built to:
 - React Router DOM  
 - FakeStore API  
 - Local storage API for data persistance
-- Vanilla CSS for styling  
+- Vanilla CSS for styling
+- Link to live app https://sage-e-commerce-rho.vercel.app/
